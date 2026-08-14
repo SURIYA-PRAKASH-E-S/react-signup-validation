@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/react-signup-validation/static/css/main.93e78f4c.css",
+    "main.js": "/react-signup-validation/static/js/main.04d2ce05.js",
+    "static/media/backgroundimage.png": "/react-signup-validation/static/media/backgroundimage.f3baa9de33cba29ada93.png",
+    "index.html": "/react-signup-validation/index.html",
+    "main.93e78f4c.css.map": "/react-signup-validation/static/css/main.93e78f4c.css.map",
+    "main.04d2ce05.js.map": "/react-signup-validation/static/js/main.04d2ce05.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.93e78f4c.css",
+    "static/js/main.04d2ce05.js"
+  ]
+}
